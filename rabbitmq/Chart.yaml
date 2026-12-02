@@ -1,4 +1,4 @@
-apiVersion: v1
+apiVersion: v2
 name: rabbitmq
 description: helm chart for rabbitmq manifest files
 version: 0.0.1 #chart version

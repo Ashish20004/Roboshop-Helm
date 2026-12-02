@@ -1,4 +1,4 @@
-apiVersion: v1
+apiVersion: v2
 name: mysql
 description: helm chart for mysql manifest files
 version: 0.0.1
