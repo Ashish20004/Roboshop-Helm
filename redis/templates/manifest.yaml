@@ -10,7 +10,7 @@ metadata:
     environment: dev 
 spec:
   serviceName: redis-headless-service
-  replicas: 1
+  replicas: {{ .Values.statefulset.replicas }}
   selector:
      matchLabels:
        project: Roboshop
