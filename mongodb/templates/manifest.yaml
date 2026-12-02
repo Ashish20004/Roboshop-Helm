@@ -29,7 +29,7 @@ spec:
       spec:
         containers:
         - name: mongodb
-          image: devzonefun/mongodb:{{ .Values.statefulset.imageVersion}}
+          image: {{ .Values.statefulset.imageName}}:{{ .Values.statefulset.imageVersion}}
           volumeMounts:
           - name: mongodb
             mountPath: /data/db
