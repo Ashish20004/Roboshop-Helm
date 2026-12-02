@@ -1,0 +1,4 @@
+statefulset:
+  replicas: 1
+  imageName: devzonefun/mysql
+  imageVersion: 2.0.0
